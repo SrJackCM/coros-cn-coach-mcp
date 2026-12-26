@@ -1,0 +1,12 @@
+node_modules/
+.env*
+data/
+secrets/
+*.log
+*.fit
+*.FIT
+*.tcx
+*.csv
+*.sqlite*
+*.db*
+.DS_Store
